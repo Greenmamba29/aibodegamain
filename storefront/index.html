@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Bodega: the corner store for AI apps</title>
+    <meta name="description" content="A small shelf of AI apps. Each one says plainly what works today and what doesn’t yet." />
+    <meta property="og:title" content="AI Bodega: the corner store for AI apps" />
+    <meta property="og:description" content="A small shelf of AI apps. Each one says plainly what works today and what doesn’t yet." />
+    <meta name="theme-color" content="#ffd21e" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#shelf">Skip to the apps</a>
+    <main>
+      <section class="front">
+        <div class="sign">
+          <h1>AI Bodega</h1>
+          <p>The corner store for AI apps. Small shelf, honest labels, one cat.</p>
+        </div>
+        <div class="counter">
+          <div id="stage" class="stage" tabindex="0" role="group" aria-label="A shop counter with four products and an orange cat. Use the left and right arrow keys to look around.">
+            <img src="/poster.webp" alt="" width="1300" height="845" />
+          </div>
+          <div id="pick" class="pick" role="group" aria-label="Pick something off the counter"></div>
+          <div id="ticket" class="ticket" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="shelf" class="shelf">
+        <h2>On the shelf</h2>
+        <ul id="list"></ul>
+      </section>
+
+      <section class="rules">
+        <h2>House rules</h2>
+        <dl>
+          <div><dt>It has to open</dt><dd>If an app doesn’t load, it doesn’t get a spot on the counter.</dd></div>
+          <div><dt>The label tells you what works</dt><dd>Open means you can use it now. Waitlist means you can’t yet.</dd></div>
+          <div><dt>No made-up numbers</dt><dd>You won’t see user counts, star ratings or customer logos here until they’re real.</dd></div>
+        </dl>
+      </section>
+    </main>
+    <footer><p>© 2026 AI Bodega. Please don’t feed the cat.</p></footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

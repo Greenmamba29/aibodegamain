@@ -1,0 +1,5 @@
+# aibodega.store is the page in storefront/. The older app in the repository root is no longer published.
+[build]
+  base = "storefront"
+  command = "npm run build"
+  publish = "dist"
