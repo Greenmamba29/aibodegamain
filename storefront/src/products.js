@@ -24,7 +24,7 @@ export const products = [
     what: 'Sell pallets and case packs on live video while an agent looks for factory prices.',
     status: 'Waitlist',
     note: 'In the works. Early access is planned for 2027.',
-    href: 'https://the-renaissance-waitlist.netlify.app',
+    href: 'https://renaissance-waitlist.vercel.app',
     cta: 'Join the waitlist',
   },
   {
